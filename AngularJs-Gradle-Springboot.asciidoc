@@ -10,9 +10,11 @@
 
 
 Cheat Sheet:
-     **ng new frontend**, to create a frontend angular js project
+
+ng new frontend, to create a frontend angular js project
+
 ? Would you like to add Angular routing? Yes
 ? Which stylesheet format would you like to use? CSS
 
-     **ng g s shared/data/data**, to create the service component interacts with REST server
-     **ng g c data-visual**, to create the model-view component
+ng g s shared/data/data, to create the service component interacts with REST server
+ng g c data-visual, to create the model-view component
