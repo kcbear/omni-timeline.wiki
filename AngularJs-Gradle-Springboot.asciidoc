@@ -14,3 +14,5 @@ ng new frontend, to create a frontend angular js project
 ng g s shared/data/data, to create the service component interacts with REST server
 
 ng g c data-visual, to create the model-view component
+
+ng serve, useful to run your angular js project as a standalone frontend to debug the typescripts
