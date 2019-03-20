@@ -5,7 +5,9 @@
 <script type="text/javascript" src="runtime.js"></script><script type="text/javascript" src="polyfills.js"></script><script type="text/javascript" src="styles.js"></script><script type="text/javascript" src="vendor.js"></script><script type="text/javascript" src="main.js"></script></body>
 
 3. Can we skip the ng build command or in other words, bundle such build step in the gradle task? Of course.
+
 3.1 create build.gradle under the Angular JS project, as shown under the frontend/ folder
+
 3.2 include the sub-project of the frontend project in the parent build.gradle
 
 Cheat Sheet:
